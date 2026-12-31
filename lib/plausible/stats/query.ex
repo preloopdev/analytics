@@ -239,3 +239,5 @@ defmodule Plausible.Stats.Query do
     query
   end
 end
+
+# overnight leaf-only change
