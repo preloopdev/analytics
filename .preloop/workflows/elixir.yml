@@ -32,9 +32,6 @@ jobs:
         postgres_image: ["postgres:18"]
         mix_test_partition: [1, 2, 3, 4, 5, 6]
         billing_subscriptions: ["0"]
-        exclude:
-          - mix_env: ce_test
-            billing_subscriptions: "1"
 
     env:
       MIX_ENV: ${{ matrix.mix_env }}
