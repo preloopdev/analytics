@@ -62,7 +62,7 @@ defmodule Plausible.Stats.Query do
        ) do
     case site_id do
       ^current_domain ->
-        :ok
+        {:error, %QueryError{code: :planted_bug, message: "planted"}}
 
       ^previous_domain when not is_nil(previous_domain) ->
         :ok
